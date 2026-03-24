@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Pets - Happy Sumi's Pet Shop</title>
+    <style>
+        /* Base Styles & Typography (Consistent with Canvas) */
+        :root {
+            --primary-color: #f39c12;
+            --secondary-color: #e67e22;
+            --dark-bg: #2c3e50;
+            --light-bg: #fdfbf7;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            margin: 0 0 15px 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--dark-bg);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-title h2 {
+            color: var(--secondary-color);
+            font-size: 2.2rem;
+        }
+
+        /* Pets Grid Layout */
+        .pets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Pet Card Styles */
+        .pet-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pet-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .pet-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .pet-info {
+            padding: 25px;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .pet-info h3 {
+            color: var(--dark-bg);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .pet-info p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .btn-interest {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn-interest:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-bg);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Happy Sumi's Pet Shop</h1>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="pets.html">Pets</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <section class="page-title">
+            <h2>Pets Available</h2>
+            <p>Meet our wonderful companions waiting for their forever homes. All our pets are health-checked and ready for love!</p>
+        </section>
+
+        <div class="pets-grid">
+            <!-- Dogs Category -->
+            <article class="pet-card">
+                <img src="images/dog.jpg" alt="Playful Dogs" class="pet-image">
+                <div class="pet-info">
+                    <h3>Happy Hounds (Dogs)</h3>
+                    <p>From energetic puppies to calm seniors, we have a variety of breeds looking for active families and cozy laps.</p>
+                    <a href="#" class="btn-interest">View All Dogs</a>
+                </div>
+            </article>
+
+            <!-- Cats Category -->
+            <article class="pet-card">
+                <img src="https://placecats.com/500/400" alt="Cuddly Cats" class="pet-image">
+                <div class="pet-info">
+                    <h3>Purr-fect Pals (Cats)</h3>
+                    <p>Looking for a feline friend? Our cats are sociable, litter-trained, and ready to bring a little magic into your life.</p>
+                    <a href="#" class="btn-interest">View All Cats</a>
+                </div>
+            </article>
+
+            <!-- Fish/Aquatics Category -->
+            <article class="pet-card">
+                <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&q=80&w=500&h=400" alt="Tropical Fish" class="pet-image">
+                <div class="pet-info">
+                    <h3>Aquatic Wonders (Fish)</h3>
+                    <p>Start your own underwater world with our vibrant selection of tropical fish, goldfish, and complete aquarium setups.</p>
+                    <a href="#" class="btn-interest">View All Fish</a>
+                </div>
+            </article>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Happy Sumi's Pet Shop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
